@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<meta name="theme-color" content="#f7f7fb">
+<title>ShopHub | Everyday Favorites</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<script src="main .js" defer></script>
+</head>
+
+
+<body class="light"></div>
+   
+
+
+
+<div class="announcement">
+A LITTLE SOMETHING SPECIAL — GET 15% OFF WITH <b>WELCOME15</b> ✦
+</div>
+
+<header class="header">
+<nav class="nav container">
+
+<a class="logo" href="#home">shop<span>hub</span><i>.</i></a>
+
+<button class="menu-toggle" id="menuToggle">☰</button>
+
+<div class="nav-links" id="navLinks">
+<a href="#home">Home</a>
+<a href="#collections">Collections</a>
+<a href="#products">Shop</a>
+<a href="#story">Our story</a>
+</div>
+
+<div class="actions">
+
+<label class="search">
+⌕
+<input id="searchInput" placeholder="Search products..." type="search">
+</label>
+
+<button class="round" id="themeToggle">
+<span id="themeIcon">☾</span>
+</button>
+
+<button class="round cart">
+♧ <b id="cartCount">0</b>
+</button>
+
+</div>
+</nav>
+</header>
+
+<main>
+
+<section class="hero container" id="home">
+
+<div class="hero-copy">
+
+<span class="eyebrow">✳ THE EVERYDAY EDIT</span>
+
+<h1>
+Good things.<br>
+<em>Great finds.</em>
+</h1>
+
+<p>
+Thoughtfully picked essentials that make your everyday feel a little more extraordinary.
+</p>
+
+<div class="hero-buttons">
+<a class="button primary" href="#products">Explore collection ↗</a>
+<a class="underlink" href="#story">Get to know us →</a>
+</div>
+
+<div class="proof">
+<div class="avatars">
+<span>A</span>
+<span>M</span>
+<span>S</span>
+<span>+</span>
+</div>
+
+<small>
+<b>Loved by 12k+</b><br>
+happy shoppers
+</small>
+<button id="btn"> switch to light</button>
+</div>
+
+</div>
+
+<div class="hero-art">
+
+<div class="orbit"></div>
+
+<img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=90" alt="Fashion">
+
+<div class="floating">
+<b>✦</b>
+<span>
+<strong>Curated for you</strong>
+<small>Little joys, every day</small>
+</span>
+</div>
+
+<div class="sticker">
+GOOD<br>VIBES<br>ONLY
+</div>
+
+</div>
+</section>
+
+<div class="trust">
+<div class="container trust-inner">
+<span>✳ Thoughtful picks</span>
+<span>✳ Secure checkout</span>
+<span>✳ Easy returns</span>
+<span>✳ Made for everyday</span>
+</div>
+</div>
+
+<section class="section container" id="collections">
+
+<div class="section-head">
+<div>
+<span class="eyebrow">A GOOD PLACE TO START</span>
+<h2>Find your <em>kind of thing.</em></h2>
+</div>
+
+<a class="underlink" href="#products">View everything →</a>
+</div>
+
+<div class="collections">
+
+<a class="collection tech" href="#products" data-filter="Tech">
+<small>01 / THE SMART STUFF</small>
+<h3>Tech &<br>gadgets</h3>
+<b>Explore ↗</b>
+</a>
+
+<a class="collection style" href="#products" data-filter="Style">
+<small>02 / YOUR DAILY LOOK</small>
+<h3>Style &<br>accessories</h3>
+<b>Explore ↗</b>
+</a>
+
+<a class="collection home" href="#products" data-filter="Home">
+<small>03 / FEEL AT HOME</small>
+<h3>Home &<br>living</h3>
+<b>Explore ↗</b>
+</a>
+
+</div>
+</section>
+
+<section class="products-section" id="products">
+
+<div class="container section">
+
+<div class="section-head">
+
+<div>
+<span class="eyebrow">THE CROWD FAVORITES</span>
+<h2>Things we're <em>into.</em></h2>
+</div>
+
+<div class="filters">
+<button class="filter active" data-filter="All">All items</button>
+<button class="filter" data-filter="Tech">Tech</button>
+<button class="filter" data-filter="Style">Style</button>
+<button class="filter" data-filter="Home">Home</button>
+</div>
+
+
+
+<div class="product-grid" id="productGrid">
+
+<article class="product" data-category="Tech" data-name="Studio wireless headphones">
+
+<div class="product-photo">
+<label>BESTSELLER</label>
+
+<img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=85" alt="Wireless headphones">
+
+<button class="add">+</button>
+</div>
+
+<div class="product-info">
+<div>
+<small>TECH</small>
+<h3>Studio Wireless Headphones</h3>
+</div>
+<b>$79.00</b>
+</div>
+
+<div class="rating">★★★★★ <span>(128)</span></div>
+</article>
+
+
+<article class="product" data-category="Style" data-name="Everyday leather tote">
+
+<div class="product-photo">
+<label>NEW IN</label>
+
+<img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=85" alt="Leather tote bag">
+
+<button class="add">+</button>
+</div>
+
+<div class="product-info">
+<div>
+<small>STYLE</small>
+<h3>Everyday Leather Tote</h3>
+</div>
+<b>$54.00</b>
+</div>
+
+<div class="rating">★★★★★ <span>(86)</span></div>
+</article>
+
+
+<article class="product" data-category="Home" data-name="Soft glow table lamp">
+
+<div class="product-photo">
+<label>EDITOR'S PICK</label>
+
+<img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=85" alt="Modern table lamp">
+
+<button class="add">+</button>
+</div>
+
+<div class="product-info">
+<div>
+<small>HOME</small>
+<h3>Soft Glow Table Lamp</h3>
+</div>
+<b>$42.00</b>
+</div>
+
+<div class="rating">★★★★★ <span>(64)</span></div>
+</article>
+
+
+<article class="product" data-category="Tech" data-name="Instant mini camera">
+
+<div class="product-photo">
+<label>JUST LANDED</label>
+
+<img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=85" alt="Compact camera">
+
+<button class="add">+</button>
+</div>
+
+<div class="product-info">
+<div>
+<small>TECH</small>
+<h3>Instant Mini Camera</h3>
+</div>
+<b>$99.00</b>
+</div>
+
+<div class="rating">★★★★★ <span>(93)</span></div>
+</article>
+
+</div>
+
+<p class="empty" id="emptyState" hidden>
+No products found. Try another search.
+</p>
+
+</div>
+</section>
+
+<section class="promo container">
+
+<div class="promo-photo"></div>
+
+<div class="promo-copy">
+
+<span class="eyebrow">A SMALL THANK YOU</span>
+
+<h2>
+Your next<br>
+favorite thing<br>
+is <em>waiting.</em>
+</h2>
+
+<p>
+Sign up for fresh finds, lovely little offers and a welcome treat for your first order.
+</p>
+
+<a class="button light-button" href="#newsletter">I'm in ↗</a>
+
+</div>
+
+<span class="sparkle">✳</span>
+</section>
+
+<section class="story container" id="story">
+
+<div class="big-mark">sh<span>.</span></div>
+
+<div>
+<span class="eyebrow">NOT JUST ANOTHER STORE</span>
+
+<h2>
+Less scrolling.<br>
+<em>More loving what you find.</em>
+</h2>
+
+<p>
+We believe the best things aren't always the loudest. ShopHub brings together useful, lovely and well-made finds — so discovering something good feels easy.
+</p>
+
+<a class="underlink" href="#products">Meet your new favorites →</a>
+</div>
+
+</section>
+
+<section class="newsletter" id="newsletter">
+
+<div class="container newsletter-inner">
+
+<div>
+<span class="eyebrow">THE GOOD STUFF, OCCASIONALLY</span>
+<h2>A little joy in<br><em>your inbox.</em></h2>
+</div>
+
+<form id="newsletterForm">
+
+<label for="email">
+Get first dibs on new drops and lovely little offers.
+</label>
+
+<div class="email-row">
+<input id="email" type="email" placeholder="Your email address" required>
+<button>→</button>
+</div>
+
+<small id="formMessage">No spam. Just the good stuff.</small>
+
+</form>
+</div>
+</section>
+
+</main>
+
+<footer>
+
+<div class="container footer-main">
+
+<a class="logo" href="#home">shop<span>hub</span><i>.</i></a>
+
+<p>Find your everyday favorite.</p>
+
+<div>
+<a href="#collections">Collections</a>
+<a href="#products">Shop</a>
+<a href="#story">Our story</a>
+<a href="#newsletter">Contact</a>
+</div>
+
+</div>
+
+<div class="container footer-bottom">
+© 2026 ShopHub. Made with a little extra care.
+<span>Instagram · Pinterest · TikTok</span>
+</div>
+
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+</body>
+</html>
